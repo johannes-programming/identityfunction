@@ -6,7 +6,7 @@ requires = [
 
 [project]
 name = "identityfunction"
-version = "1.2.0.post1"
+version = "1.2.1"
 description = "This project provides the identity function."
 readme = "README.rst"
 keywords = []
@@ -50,6 +50,7 @@ lint.select = [
     "PLE0605",
     "RUF022",
     "RUF068",
+    "TC",
     "UP035",
 ]
 

@@ -3,9 +3,11 @@ from __future__ import annotations
 __all__: list[str] = ["identityfunction", "main", "parse_args", "run"]
 
 import argparse
-from collections import abc
 from importlib import metadata
-from typing import Any, TypeVar
+from typing import TYPE_CHECKING, Any, TypeVar
+
+if TYPE_CHECKING:
+    from collections import abc
 
 Value = TypeVar("Value")
 

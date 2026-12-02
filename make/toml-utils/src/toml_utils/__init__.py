@@ -78,8 +78,9 @@ def print_help() -> None:
     rows.append(["  -h, --help", "Show this help message and return."])
     justs = list()
     for row in rows:
-        justs += [6] * (len(justs) - len(row))
-        justs = [max(j, len(c)) for j, c in zip(justs, row)]
+        justs += [6] * (len(row) - len(justs))
+        for i, cell in enumerate(row):
+            justs[i] = max(justs[i], len(cell))
     for row in rows:
         line = ""
         for just, cell in zip(justs, row):

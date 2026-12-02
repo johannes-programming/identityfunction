@@ -41,9 +41,8 @@ clean:
 commit: add
 	git commit --allow-empty $(PARAMS);
 
-commit-version: add make-identityfunction
-	conda run -n make-identityfunction pip install 'toml-get<2,>=1.1' >/dev/null;
-	git commit --allow-empty "$$(conda run -n make-identityfunction python -m toml_get @make/toml-get.txt)";
+commit-version: add toml-utils
+	git commit --allow-empty "$$(conda run -n make-identityfunction python -m toml_utils toml_get @make/toml-get.txt)";
 
 dist: clean build
 

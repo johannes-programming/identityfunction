@@ -23,11 +23,8 @@ def get_from_file(
     stream: io.BufferedReader
     x: str
     y: int | str
-    if infile == "-":
-        data = tomllib.loads(input())
-    else:
-        with open_arg(infile, "rb") as stream:
-            data = tomllib.load(stream)
+    with open_arg(infile, "rb") as stream:
+        data = tomllib.load(stream)
     for x in keys:
         try:
             y = str(x) if isinstance(data, dict) else int(x)

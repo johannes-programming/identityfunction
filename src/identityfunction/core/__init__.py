@@ -31,7 +31,7 @@ def main(args: abc.Iterable[str] | None = None) -> int:
         if isinstance(exit.code, int):
             return int(exit.code)
         else:
-            return int(bool(exit.code))
+            return int(exit.code is not None)
     except BaseException:
         return 1
     else:

@@ -1,3 +1,5 @@
+"""Implement the identity function and its command-line interface."""
+
 from __future__ import annotations
 
 __all__: list[str] = ["identityfunction", "main", "parse_args", "run"]
@@ -13,12 +15,12 @@ Value = TypeVar("Value")
 
 
 def identityfunction(value: Value, /) -> Value:
-    "This function returns the value given to it."
+    """Return the given value unchanged."""
     return value
 
 
 def main(args: abc.Iterable[str] | None = None) -> int:
-    "This command applies the identity function to value."
+    """Run the command-line interface and return an exit status."""
     kwargs: dict[str, Any]
     space: argparse.Namespace
     value: str
@@ -39,6 +41,7 @@ def main(args: abc.Iterable[str] | None = None) -> int:
 
 
 def parse_args(args: abc.Iterable[str] | None = None) -> argparse.Namespace:
+    """Parse the command-line arguments."""
     parser: argparse.ArgumentParser
     version: str
     parser = argparse.ArgumentParser(
@@ -66,4 +69,5 @@ def parse_args(args: abc.Iterable[str] | None = None) -> argparse.Namespace:
 
 
 def run(value: object, /) -> None:
+    """Print the given value."""
     print(value)

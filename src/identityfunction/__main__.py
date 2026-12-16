@@ -1,3 +1,5 @@
+"""Run the identity function from the command line."""
+
 from __future__ import annotations
 
 __all__: list[str] = ["main"]

@@ -1,3 +1,5 @@
+"""Provide the identity function test runner."""
+
 from __future__ import annotations
 
 __all__: list[str] = ["test"]
@@ -6,7 +8,7 @@ import unittest
 
 
 def test() -> unittest.TextTestResult:
-    "This function runs all the tests."
+    """Run all the tests."""
     loader: unittest.TestLoader
     runner: unittest.TextTestRunner
     suite: unittest.TestSuite

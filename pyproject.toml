@@ -6,7 +6,7 @@ requires = [
 
 [project]
 name = "identityfunction"
-version = "1.2.3"
+version = "1.2.4"
 description = "This project provides the identity function."
 readme.content-type = "text/x-rst"
 readme.file = "README.rst"
